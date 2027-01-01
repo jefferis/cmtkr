@@ -71,3 +71,11 @@ NumericMatrix streamxform(NumericMatrix points, CharacterVector reglist,
   }
   return pointst;
 }
+
+// Native routines can then only be called via their registered R symbol objects,
+// not by name as a string
+// (cast needed since macOS system headers included via CMTK redefine TRUE as int)
+// [[Rcpp::init]]
+void force_symbols(DllInfo *dll) {
+  R_forceSymbols(dll, static_cast<Rboolean>(1));
+}

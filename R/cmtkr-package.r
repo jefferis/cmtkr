@@ -3,6 +3,6 @@
 #' @name cmtkr-package
 #' @aliases cmtkr
 #' @keywords package
-#' @useDynLib cmtkr
+#' @useDynLib cmtkr, .registration = TRUE
 #' @importFrom Rcpp evalCpp
 "_PACKAGE"

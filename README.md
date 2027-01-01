@@ -1,6 +1,7 @@
 # cmtkr
   <!-- badges: start -->
-  [![R-CMD-check](https://github.com/jefferis/cmtkr/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/jefferis/cmtkr/actions/workflows/R-CMD-check.yaml)
+[![CRAN status](https://www.r-pkg.org/badges/version/cmtkr)](https://CRAN.R-project.org/package=cmtkr)
+[![R-CMD-check](https://github.com/jefferis/cmtkr/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/jefferis/cmtkr/actions/workflows/R-CMD-check.yaml)
   <!-- badges: end -->
 
 An R package to wrap [CMTK](https://www.nitrc.org/projects/cmtk/), the
