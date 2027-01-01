@@ -32,6 +32,6 @@
 #' streamxform(m, c("--inverse", StoB1, "--inverse", B1toB2, TtoB2))
 #' }
 streamxform <- function(points, reglist, inversionTolerance = 1e-8, affineonly = FALSE) {
-    .Call('_cmtkr_streamxform', PACKAGE = 'cmtkr', points, reglist, inversionTolerance, affineonly)
+    .Call(`_cmtkr_streamxform`, points, reglist, inversionTolerance, affineonly)
 }
 

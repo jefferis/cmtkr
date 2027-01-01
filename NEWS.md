@@ -1,3 +1,8 @@
+# cmtkr (development version)
+
+* Force native routines to be called via registered symbols (fixes R-devel check
+  NOTE).
+
 # cmtkr 0.2.3
 
 * Replaced deprecated `finite(...)` checks with `std::isfinite(...)` across 
